@@ -92,15 +92,16 @@ surge-tools/
 - [Surge官网](https://nssurge.com/)
 - [Surge社区1](https://t.me/SurgeCommunity)
 - [Surge社区2](https://t.me/loveapps)
+- [surge模块](https://son.zhiaon.top/)
 
-### 推荐配置
+### surge推荐配置
 - [开发者推荐最小配置](https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/Spec/Surge-Developer.conf)
 - [Lucky配置](https://raw.githubusercontent.com/As-Lucky/Lucky/main/Lucky-Surge.conf)
 - [深巷有喵配置](https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/Spec/Surge-EN.conf)
 
-### 模块资源
-- [模块查找](https://surge.qingr.moe)
-- [Yfamily教程](https://whatshub.top/)
+### surge模块资源
+- [surge模块查找](https://surge.qingr.moe)
+- [Yfamily-多合一网站](https://whatshub.top/)
 - [Rabbit-Spec模块](https://github.com/Rabbit-Spec/Surge/tree/Master/Module)
 
 ### 必装模块
@@ -110,14 +111,51 @@ surge-tools/
 - [模块使用教程](https://mylucky.cyou/post/20240107003508.html)
 - [可莉插件网站surge适配版模块@baby](https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/pluginhub.sgmodule) 需要配合scriptHub和可莉的插件中心使用
 ### 规则资源
-- [分流规则](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule)
-- [复写规则](https://github.com/blackmatrix7/ios_rule_script/tree/master/rewrite)
+- [分流规则](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule)- 已弃用
+- [复写规则](https://github.com/blackmatrix7/ios_rule_script/tree/master/rewrite)-已弃用
 
 ### Loon相关资源
 - [可莉的插件中心](https://pluginhub.kelee.one)
 - [可莉的插件仓库](https://github.com/luestr/ProxyResource)
 - [奶思去广告仓库](https://github.com/fmz200/wool_scripts)
 - [奶思去广告直达](https://github.com/fmz200/wool_scripts/blob/main/README-RULE.md)
+- 可莉频道: @ibilibili
+
+### qx相关资源
+- [ZenmoFeiShi](https://zenmofeishi.github.io/Qx/)频道: @Nzmgs
+
+### Stash相关资源
+- [stash覆写仓库](https://your98k.github.io/Rule-Hub/)
+
+### 规则相关
+[blackmatrix7新规则](https://magicrule.pages.dev/) 推荐, 屏蔽了HK节点
+
+异响来源X: https://x.com/fhwofjow51260/status/2094400741473714638?a=Ob7aaEG0uuE68TGtY14
+1）ACL4SSR —— Clash 老牌规则库，国内外分流、广告、流媒体都比较全
+github.com/ACL4SSR/ACL4SSR
+
+2）MetaCubeX —— Mihomo / Clash Meta 常用 GeoSite、GeoIP 规则库
+github.com/MetaCubeX/meta…
+
+3）Custom OpenClash Rules —— OpenClash 专用分流规则，适合懒人直接配置
+github.com/Aethersailor/C…
+
+4）Loyalsoldier —— Clash 经典规则集，直连、代理、广告等分类清晰
+github.com/Loyalsoldier/c…
+
+5）blackmatrix7 —— 非常全面，AI、Telegram、Apple、流媒体等都有独立规则
+github.com/blackmatrix7/i…
+
+6）Sukka Ruleset —— 现代化分流规则，支持 Surge、Mihomo、sing-box、Stash 等
+github.com/SukkaW/Surge
+
+## 去广告频道&脚本&模块频道
+广告必须思: @Aa28413761
+杏九: @XinG9102
+loon 可莉: @ibilibili
+
+
+
 
 ## 👏 致谢 Credits
 
