@@ -1,4 +1,5 @@
-# Surge Tools
+# Surge Tools--不维护了
+https://routestack.nekonuo.com/
 
 
 一个用于合并和管理 Surge 规则和模块的工具。A tool for merging and managing Surge rules and modules.
